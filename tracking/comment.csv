@@ -1,2 +1,3 @@
 comment_id,task_id,subtask_id,kind,page,measure_start,measure_end,author_id,timestamp,resolved,parent_id,body,fragment
 50098d7e,P0003,S0001,fail,2,,,297915765,2026-12-26T14:40:44.583Z,true,,"System 2, staves 3–4 (grand staff): Test: cymbals and cello are no grand staff.",
+,P0006,S0001,fail,1,,,,,,,Test: name the cymbals in full,
