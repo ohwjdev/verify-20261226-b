@@ -1,0 +1,136 @@
+{
+	"note": "Corrected layout boxes, in the page image's pixel space. The measure zones in score.mei are the measure boxes grown by a margin. systems gives per page how many of the measures each system has.",
+	"layoutModel": {
+		"name": "dvorak-ola",
+		"version": "2.0-2025-03-09"
+	},
+	"detected": "2026-12-26",
+	"pages": [
+		{
+			"image": "../img/01.png",
+			"measures": [
+				{
+					"ulx": 248,
+					"uly": 82,
+					"lrx": 887,
+					"lry": 559
+				},
+				{
+					"ulx": 887,
+					"uly": 82,
+					"lrx": 1364,
+					"lry": 559
+				},
+				{
+					"ulx": 1363,
+					"uly": 81,
+					"lrx": 1845,
+					"lry": 561
+				},
+				{
+					"ulx": 45,
+					"uly": 729,
+					"lrx": 716,
+					"lry": 1208
+				},
+				{
+					"ulx": 722,
+					"uly": 730,
+					"lrx": 1325,
+					"lry": 1208
+				},
+				{
+					"ulx": 1325,
+					"uly": 729,
+					"lrx": 1845,
+					"lry": 1208
+				},
+				{
+					"ulx": 46,
+					"uly": 1376,
+					"lrx": 624,
+					"lry": 1855
+				},
+				{
+					"ulx": 623,
+					"uly": 1377,
+					"lrx": 1054,
+					"lry": 1854
+				},
+				{
+					"ulx": 1066,
+					"uly": 1377,
+					"lrx": 1845,
+					"lry": 1855
+				}
+			],
+			"staves": [],
+			"grandstaves": [],
+			"systems": [
+				3,
+				3,
+				3
+			]
+		},
+		{
+			"image": "../img/02.png",
+			"measures": [
+				{
+					"ulx": 46,
+					"uly": 81,
+					"lrx": 747,
+					"lry": 559
+				},
+				{
+					"ulx": 748,
+					"uly": 81,
+					"lrx": 1320,
+					"lry": 559
+				},
+				{
+					"ulx": 1322,
+					"uly": 81,
+					"lrx": 1846,
+					"lry": 560
+				},
+				{
+					"ulx": 46,
+					"uly": 729,
+					"lrx": 754,
+					"lry": 1207
+				},
+				{
+					"ulx": 764,
+					"uly": 729,
+					"lrx": 1388,
+					"lry": 1208
+				},
+				{
+					"ulx": 1389,
+					"uly": 729,
+					"lrx": 1845,
+					"lry": 1208
+				},
+				{
+					"ulx": 46,
+					"uly": 1377,
+					"lrx": 365,
+					"lry": 1854
+				},
+				{
+					"ulx": 363,
+					"uly": 1378,
+					"lrx": 507,
+					"lry": 1854
+				}
+			],
+			"staves": [],
+			"grandstaves": [],
+			"systems": [
+				3,
+				3,
+				2
+			]
+		}
+	]
+}
