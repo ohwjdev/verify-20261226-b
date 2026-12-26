@@ -1,2 +1,3 @@
 timestamp,task_id,subtask_id,user_id,action,outcome,detail,command,version,input,pr
 2026-12-26T14:31:16.199Z,P0001,,297915765,claim_encoding,accepted,,campaign.claimTask,1,"{""task_id"":""P0001""}",1
+2026-12-26T14:34:07.048Z,P0001,,297915765,submit_encoding,accepted,,campaign.submitOmrLayout,2,"{""task_id"":""P0001"",""staves"":0,""grandstaves"":0,""measures"":17,""systems"":4}",2
