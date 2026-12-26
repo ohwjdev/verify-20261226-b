@@ -97,6 +97,14 @@
                <p>Set the score definition (P0006)</p>
             </changeDesc>
          </change>
+         <change n="9" isodate="2026-12-26">
+            <respStmt>
+               <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
+            </respStmt>
+            <changeDesc>
+               <p>Set the score definition (P0006)</p>
+            </changeDesc>
+         </change>
       </revisionDesc>
    </meiHead>
    <music xml:id="music-1">
@@ -139,7 +147,7 @@
                         <instrDef xml:id="scoreDef-1-instrDef-2"/>
                      </staffDef>
                      <staffDef xml:id="i3-staff1" n="3" lines="5" clef.shape="perc" clef.line="3" keysig="0" meter.count="2" meter.unit="4">
-                        <label xml:id="scoreDef-1-label-3">Becken</label>
+                        <label xml:id="scoreDef-1-label-3">Becken (Paar)</label>
                         <instrDef xml:id="scoreDef-1-instrDef-3"/>
                      </staffDef>
                      <staffDef xml:id="i4-staff1" n="4" lines="5" clef.shape="F" clef.line="4" meter.count="2" meter.unit="4">
